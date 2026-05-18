@@ -1,0 +1,180 @@
+/* UI cua extension doi gia khuyen mai TikTok Shop */
+#ttkm-root,
+#ttkm-root * {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#ttkm-floating-button {
+  position: fixed;
+  right: 22px;
+  bottom: 96px;
+  z-index: 2147483646;
+  border: 0;
+  border-radius: 8px;
+  background: #111827;
+  color: #fff;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+  cursor: pointer;
+}
+
+#ttkm-floating-button:hover {
+  background: #0f172a;
+}
+
+#ttkm-panel {
+  position: fixed;
+  right: 22px;
+  bottom: 146px;
+  width: 340px;
+  z-index: 2147483647;
+  display: none;
+  overflow: hidden;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #fff;
+  color: #111827;
+  box-shadow: 0 18px 42px rgba(15, 23, 42, 0.25);
+}
+
+#ttkm-panel.ttkm-open {
+  display: block;
+}
+
+.ttkm-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  background: #f3f4f6;
+  border-bottom: 1px solid #e5e7eb;
+  cursor: move;
+  user-select: none;
+}
+
+.ttkm-title {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.ttkm-close-icon {
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #374151;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.ttkm-body {
+  display: grid;
+  gap: 10px;
+  padding: 12px;
+}
+
+.ttkm-field {
+  display: grid;
+  gap: 5px;
+}
+
+.ttkm-field label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #374151;
+}
+
+.ttkm-field input {
+  width: 100%;
+  height: 36px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 7px 9px;
+  background: #fff;
+  color: #111827;
+  font-size: 14px;
+  outline: none;
+}
+
+.ttkm-field input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+.ttkm-warning {
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+  background: #fef2f2;
+  color: #991b1b;
+  padding: 8px 9px;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.ttkm-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.ttkm-button {
+  min-height: 36px;
+  border: 0;
+  border-radius: 6px;
+  color: #fff;
+  padding: 8px 10px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ttkm-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.ttkm-scan {
+  background: #2563eb;
+}
+
+.ttkm-apply {
+  background: #f97316;
+}
+
+.ttkm-undo {
+  background: #6b7280;
+}
+
+.ttkm-close {
+  background: #374151;
+}
+
+.ttkm-status {
+  min-height: 34px;
+  border-radius: 6px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  color: #374151;
+  padding: 8px 9px;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.ttkm-highlight {
+  outline: 3px solid #f59e0b !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.2) !important;
+}
+
+.ttkm-changed {
+  outline: 3px solid #ef4444 !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.18) !important;
+}
