@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "TikTok Shop - Doi gia khuyen mai hang loat",
-  "version": "1.0.1",
-  "description": "Ho tro quet, doi va hoan tac gia khuyen mai SKU hang loat tren TikTok Shop Seller Center.",
+  "name": "Doi gia hang loat tren moi website",
+  "version": "1.0.2",
+  "description": "Ho tro quet, doi va hoan tac gia trong cac input tren nhieu website.",
   "icons": {
     "16": "icons/icon-16.png",
     "32": "icons/icon-32.png",
@@ -10,7 +10,7 @@
     "128": "icons/icon-128.png"
   },
   "action": {
-    "default_title": "Đổi giá khuyến mãi",
+    "default_title": "Đổi giá hàng loạt",
     "default_icon": {
       "16": "icons/icon-16.png",
       "32": "icons/icon-32.png",
@@ -21,7 +21,8 @@
   "content_scripts": [
     {
       "matches": [
-        "https://seller-vn.tiktok.com/promotion/marketing-tools/discount/edit/*"
+        "http://*/*",
+        "https://*/*"
       ],
       "js": [
         "content.js"
@@ -34,6 +35,7 @@
   ],
   "permissions": [],
   "host_permissions": [
-    "https://seller-vn.tiktok.com/*"
+    "http://*/*",
+    "https://*/*"
   ]
 }
