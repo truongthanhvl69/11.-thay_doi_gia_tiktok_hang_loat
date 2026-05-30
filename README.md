@@ -1,6 +1,6 @@
-# Đổi Giá Hàng Loạt Trên Mọi Website
+# Omni Price Master
 
-Chrome Extension Manifest V3 hỗ trợ quét, highlight, thay và hoàn tác giá trong các ô nhập liệu trên nhiều website.
+Omni Price Master là Chrome Extension Manifest V3 hỗ trợ quét, highlight, thay và hoàn tác giá trong các ô nhập liệu trên nhiều website.
 
 Extension chạy trên các website dùng giao thức:
 
@@ -29,7 +29,7 @@ Theo giới hạn của Chrome, extension không inject vào các trang nội b�
 ## Cách sử dụng
 
 1. Vào website có các ô nhập giá cần thay.
-2. Bấm nút nổi `Đổi giá`.
+2. Bấm nút nổi `Omni Price`.
 3. Nhập `Giá hiện tại cần tìm`, ví dụ `720000`, `720.000`, `720,000` hoặc `720.000đ`.
 4. Nhập `Giá mới muốn thay`, ví dụ `699000` hoặc `699.000`.
 5. Bấm `Quét giá` để highlight các ô khớp giá.

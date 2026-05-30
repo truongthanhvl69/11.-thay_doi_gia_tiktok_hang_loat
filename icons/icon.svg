@@ -1,19 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="TikTok Shop bulk promotion price editor icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Omni Price Master icon">
   <defs>
-    <linearGradient id="bg" x1="20" y1="12" x2="108" y2="116" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#0f172a"/>
-      <stop offset="1" stop-color="#111827"/>
+    <linearGradient id="bg" x1="18" y1="10" x2="110" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#172554"/>
     </linearGradient>
-    <linearGradient id="tag" x1="30" y1="27" x2="98" y2="99" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ff7a1a"/>
-      <stop offset="1" stop-color="#f97316"/>
+    <linearGradient id="tag" x1="40" y1="39" x2="97" y2="97" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22c55e"/>
+      <stop offset="1" stop-color="#16a34a"/>
     </linearGradient>
   </defs>
   <rect width="128" height="128" rx="26" fill="url(#bg)"/>
-  <path d="M35 26h45.8c3 0 5.9 1.2 8 3.4l16 16c4.4 4.4 4.4 11.6 0 16L62.4 103.8c-4.4 4.4-11.6 4.4-16 0L18.2 75.6c-4.4-4.4-4.4-11.6 0-16L35 42.8V26z" fill="url(#tag)"/>
-  <circle cx="76" cy="45" r="7" fill="#fff7ed"/>
-  <path d="M42 55h34" stroke="#fff7ed" stroke-width="8" stroke-linecap="round"/>
-  <path d="M42 73h24" stroke="#fff7ed" stroke-width="8" stroke-linecap="round"/>
-  <path d="M82 73h20" stroke="#22c55e" stroke-width="7" stroke-linecap="round"/>
-  <path d="M95 62l12 11-12 11" fill="none" stroke="#22c55e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="64" cy="64" r="42" fill="none" stroke="#facc15" stroke-width="10"/>
+  <path d="M23 64h82" stroke="#facc15" stroke-width="7" stroke-linecap="round" opacity=".72"/>
+  <path d="M64 23c15 14 22 28 22 41s-7 27-22 41c-15-14-22-28-22-41s7-27 22-41z" fill="none" stroke="#fde68a" stroke-width="6" stroke-linejoin="round" opacity=".86"/>
+  <path d="M58 42h27.5c2.7 0 5.2 1.1 7.1 2.9l12.5 12.5c3.9 3.9 3.9 10.2 0 14.1L77.6 99c-3.9 3.9-10.2 3.9-14.1 0L40.9 76.4c-3.9-3.9-3.9-10.2 0-14.1L58 45.2V42z" fill="url(#tag)"/>
+  <circle cx="82" cy="59" r="6" fill="#ecfdf5"/>
+  <path d="M66 58c-6 0-10 3.2-10 7.7 0 10 22 4.8 22 15.4 0 4.6-4.2 7.9-11 7.9-5.3 0-10.1-1.8-13.2-5" fill="none" stroke="#ecfdf5" stroke-width="7" stroke-linecap="round"/>
+  <path d="M66 52v43" stroke="#ecfdf5" stroke-width="6" stroke-linecap="round"/>
 </svg>

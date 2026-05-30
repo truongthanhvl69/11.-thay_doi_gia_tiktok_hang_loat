@@ -266,10 +266,10 @@
     const root = document.createElement('div');
     root.id = EXTENSION_ID;
     root.innerHTML = `
-      <button id="ttkm-floating-button" type="button">Đổi giá</button>
-      <section id="ttkm-panel" aria-label="Công cụ đổi giá hàng loạt">
+      <button id="ttkm-floating-button" type="button">Omni Price</button>
+      <section id="ttkm-panel" aria-label="Omni Price Master">
         <div class="ttkm-header" id="ttkm-drag-handle">
-          <div class="ttkm-title">Đổi giá hàng loạt</div>
+          <div class="ttkm-title">Omni Price Master</div>
           <button class="ttkm-close-icon" id="ttkm-close-icon" type="button" title="Đóng">×</button>
         </div>
         <div class="ttkm-body">
