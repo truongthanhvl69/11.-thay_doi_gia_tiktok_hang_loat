@@ -170,7 +170,7 @@
 
     const formattedNewPrice = formatVnPrice(normalizedNewPrice);
     const confirmed = window.confirm(
-      `Extension chỉ thay giá trên giao diện. Vui lòng kiểm tra kỹ trước khi bấm Đồng ý và đăng.\n\nBạn muốn thay ${validInputs.length} ô giá sang ${formattedNewPrice}đ?`
+      `Extension chỉ thay giá trên giao diện hiện tại. Vui lòng kiểm tra kỹ trước khi lưu hoặc xác nhận trên website.\n\nBạn muốn thay ${validInputs.length} ô giá sang ${formattedNewPrice}đ?`
     );
 
     if (!confirmed) return;
@@ -191,7 +191,7 @@
       input.classList.add(CHANGED_CLASS);
     });
 
-    setStatus(`Đã thay ${changedCount} ô sang ${formattedNewPrice}đ. Vui lòng kiểm tra kỹ rồi tự bấm Đồng ý và đăng nếu đúng.`);
+    setStatus(`Đã thay ${changedCount} ô sang ${formattedNewPrice}đ. Vui lòng kiểm tra kỹ rồi tự lưu hoặc xác nhận trên website nếu đúng.`);
   }
 
   function undoBulkChange() {
@@ -200,7 +200,7 @@
     });
 
     if (!validHistory.length) {
-      setStatus('Chưa có dữ liệu để hoàn tác, hoặc các ô đã bị TikTok Shop render lại.');
+      setStatus('Chưa có dữ liệu để hoàn tác, hoặc các ô đã bị website render lại.');
       return;
     }
 
@@ -266,10 +266,10 @@
     const root = document.createElement('div');
     root.id = EXTENSION_ID;
     root.innerHTML = `
-      <button id="ttkm-floating-button" type="button">Đổi giá KM</button>
-      <section id="ttkm-panel" aria-label="Công cụ đổi giá khuyến mãi">
+      <button id="ttkm-floating-button" type="button">Đổi giá</button>
+      <section id="ttkm-panel" aria-label="Công cụ đổi giá hàng loạt">
         <div class="ttkm-header" id="ttkm-drag-handle">
-          <div class="ttkm-title">Đổi giá khuyến mãi</div>
+          <div class="ttkm-title">Đổi giá hàng loạt</div>
           <button class="ttkm-close-icon" id="ttkm-close-icon" type="button" title="Đóng">×</button>
         </div>
         <div class="ttkm-body">
@@ -281,7 +281,7 @@
             <label for="ttkm-new-price">Giá mới muốn thay</label>
             <input id="ttkm-new-price" type="text" inputmode="numeric" placeholder="Ví dụ: 699.000">
           </div>
-          <div class="ttkm-warning">Extension chỉ thay giá trên giao diện. Vui lòng kiểm tra kỹ trước khi bấm Đồng ý và đăng.</div>
+          <div class="ttkm-warning">Extension chỉ thay giá trên giao diện hiện tại. Vui lòng kiểm tra kỹ trước khi lưu hoặc xác nhận trên website.</div>
           <div class="ttkm-actions">
             <button class="ttkm-button ttkm-scan" id="ttkm-scan" type="button">Quét giá</button>
             <button class="ttkm-button ttkm-apply" id="ttkm-apply" type="button">Thay hàng loạt</button>
